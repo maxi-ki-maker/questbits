@@ -278,6 +278,12 @@ img.ampliable:focus-visible { outline: 3px solid var(--oro); outline-offset: 3px
 .tarjeta h3 { display: flex; align-items: center; gap: 10px; font-size: 1.15rem; color: var(--oro-claro); }
 .tarjeta p { color: var(--texto-2); margin: 0; }
 .tarjeta b { color: var(--texto); }
+/* Vitrina: una imagen ancha con su título encima */
+.vitrina { text-align: center; margin: 0 auto 80px; max-width: 1000px; }
+.vitrina h3 { font-size: 1.6rem; color: var(--oro); }
+.vitrina p { color: var(--texto-2); max-width: 620px; margin: 8px auto 24px; }
+.vitrina img { width: 100%; height: auto; display: block; }
+
 .nota-centrada { text-align: center; color: var(--texto-2); margin: 32px auto 0; max-width: 640px; }
 .nota-centrada b { color: var(--oro-claro); }
 
