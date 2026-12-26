@@ -82,7 +82,7 @@ The same adventure on Android, with notifications that remind you of your tasks 
   &nbsp;
   <img src="imagenes/github/movil_hero.png" alt="Hero on Android" width="22%">
   &nbsp;
-  <img src="imagenes/github/movil_quests.png" alt="Quests on Android" width="22%">
+  <img src="imagenes/github/movil_quests.png" alt="The path on Android: bosses and quests, chapter by chapter" width="22%">
 </p>
 
 ---
